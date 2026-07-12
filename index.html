@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanchana S | Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #020c09;
+            --accent: #2ecc71;
+            --glass: rgba(11, 46, 36, 0.4);
+        }
+
+        body {
+            background-color: var(--bg-deep);
+            color: #d1fae5;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        /* Smooth Glassmorphism */
+        .glass-card {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(46, 204, 113, 0.1);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: var(--accent);
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+            background: rgba(11, 46, 36, 0.6);
+        }
+
+        /* High-Impact Highlight Style (Education & Radio Hub) */
+        .highlight-section {
+            background: linear-gradient(135deg, rgba(46, 204, 113, 0.15) 0%, rgba(11, 46, 36, 0.7) 100%);
+            border: 2px solid var(--accent);
+            box-shadow: 0 0 30px rgba(46, 204, 113, 0.1);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #2ecc71, #a7f3d0);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: var(--bg-deep); }
+        ::-webkit-scrollbar-thumb { background: #0b2e24; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 backdrop-blur-md border-b border-emerald-900/20 py-5 px-10 flex justify-between items-center">
+        <span class="text-xl font-black tracking-tighter gradient-text">SANCHANA S</span>
+        <div class="hidden md:flex space-x-8 text-[10px] uppercase tracking-[0.3em] font-bold text-emerald-100/50">
+            <a href="#about" class="hover:text-emerald-400 transition">Home</a>
+            <a href="#education" class="hover:text-emerald-400 transition">Education</a>
+            <a href="#projects" class="hover:text-emerald-400 transition">Projects</a>
+            <a href="#contact" class="hover:text-emerald-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="about" class="min-h-screen flex flex-col justify-center items-center px-6 text-center">
+        <div data-aos="zoom-out" data-aos-duration="1500">
+            <h1 class="text-7xl md:text-9xl font-black tracking-tighter mb-4 text-white">SANCHANA S</h1>
+            <p class="text-emerald-500 mono tracking-[0.4em] text-sm md:text-base font-bold uppercase mb-8">B.Sc. Computer Systems and Design Student</p>
+            <div class="flex gap-6 justify-center">
+                <a href="https://linkedin.com" target="_blank" class="p-4 glass-card rounded-full text-xl hover:text-emerald-400 transition"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com" target="_blank" class="p-4 glass-card rounded-full text-xl hover:text-emerald-400 transition"><i class="fab fa-github"></i></a>
+                <a href="mailto:sanchanasivakumar.in@gmail.com" class="p-4 glass-card rounded-full text-xl hover:text-emerald-400 transition"><i class="far fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Highlighted Education (Flipping Section) -->
+    <section id="education" class="py-12 px-6 md:px-24">
+        <div class="max-w-5xl mx-auto highlight-section p-10 md:p-16 rounded-[3rem] relative overflow-hidden mb-12" 
+             data-aos="flip-up" data-aos-duration="1200">
+            <div class="relative z-10">
+                <h3 class="text-emerald-400 mono text-sm font-bold tracking-widest mb-2 uppercase">Core Academic</h3>
+                <h2 class="text-4xl md:text-6xl font-black text-white mb-4 uppercase tracking-tighter leading-none">PSG College <br>of Technology</h2>
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                    <div>
+                        <p class="text-emerald-100/70 text-xl font-light tracking-wide uppercase">B.Sc. Computer Systems and Design</p>
+                        <p class="text-emerald-500 mono mt-2 tracking-widest">Batch 2024 – 2027</p>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-emerald-100/40 text-xs font-bold mono uppercase mb-1 tracking-tighter">Academic Excellence</p>
+                        <p class="text-5xl md:text-7xl font-black text-emerald-400 leading-none">8.15 <span class="text-xl text-emerald-700">CGPA</span></p>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute -right-10 -bottom-10 opacity-10 text-[15rem] text-emerald-500">
+                <i class="fas fa-user-graduate"></i>
+            </div>
+        </div>
+
+        <!-- Highlighted Radio Hub (Flipping Section) -->
+        <div class="max-w-5xl mx-auto highlight-section p-10 md:p-16 rounded-[3rem] relative overflow-hidden" 
+             data-aos="flip-up" data-aos-duration="1200" data-aos-delay="200">
+            <div class="relative z-10 flex flex-col md:flex-row items-center gap-10">
+                <div class="text-center md:text-left">
+                    <h3 class="text-emerald-400 mono text-sm font-bold tracking-widest mb-2 uppercase">Media Hub Leadership</h3>
+                    <h2 class="text-4xl md:text-5xl font-black text-white mb-6 uppercase tracking-tighter">PSG Tech Radio Hub</h2>
+                    <p class="text-emerald-100/70 text-lg leading-relaxed max-w-2xl">
+                        Active Member of the Media Club. Leading event organization, managing publicity, and coordinating media activities. Contributing to the creative and administrative backbone of the college's radio ecosystem.
+                    </p>
+                    <div class="flex gap-4 mt-8 flex-wrap justify-center md:justify-start">
+                        <span class="px-4 py-2 bg-emerald-500/10 rounded-full text-[10px] font-bold mono border border-emerald-500/20 text-emerald-400 uppercase">Event Organization</span>
+                        <span class="px-4 py-2 bg-emerald-500/10 rounded-full text-[10px] font-bold mono border border-emerald-500/20 text-emerald-400 uppercase">Publicity</span>
+                        <span class="px-4 py-2 bg-emerald-500/10 rounded-full text-[10px] font-bold mono border border-emerald-500/20 text-emerald-400 uppercase">Content Hub</span>
+                    </div>
+                </div>
+                <div class="text-emerald-500/20 text-[12rem] absolute -right-10 -bottom-10 opacity-20 hidden md:block">
+                    <i class="fas fa-microphone-alt"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship & Toolkit (Fading Sections) -->
+    <section class="py-24 px-6 md:px-24">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-16">
+            <div data-aos="fade-right">
+                <h2 class="text-3xl font-black mb-10 flex items-center gap-4 text-white uppercase tracking-tighter italic">Internship</h2>
+                <div class="glass-card p-8 rounded-3xl border-l-4 border-l-emerald-500">
+                    <span class="text-xs font-bold mono text-emerald-500 uppercase tracking-widest">Accent Techno Soft | Summer 2025</span>
+                    <h3 class="text-2xl font-bold mt-2">Data Analytics Intern</h3>
+                    <p class="mt-4 text-emerald-100/60 leading-relaxed">
+                        Focused on Python for data analytics, data cleaning, and EDA. Built interactive Streamlit applications to analyze and visualize complex trends from large datasets.
+                    </p>
+                </div>
+            </div>
+            <div data-aos="fade-left">
+                <h2 class="text-3xl font-black mb-10 flex items-center gap-4 text-white uppercase tracking-tighter italic">Skill Toolkit</h2>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">Python / Streamlit</div>
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">SQL / Oracle</div>
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">Pandas / EDA</div>
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">C++ / Java</div>
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">HTML / CSS</div>
+                    <div class="glass-card p-4 rounded-xl text-center mono text-xs font-bold uppercase tracking-tighter">Git / GitHub</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Portfolio -->
+    <section id="projects" class="py-24 px-6 md:px-24 bg-[#010806]">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-5xl font-black mb-16 text-center text-white tracking-tighter uppercase" data-aos="fade-up">Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Project: Rape Case Analysis -->
+                <a href="https://github.com" target="_blank" class="glass-card p-8 rounded-[2rem] group" data-aos="zoom-in">
+                    <div class="flex justify-between items-start mb-10">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-black">
+                            <i class="fas fa-chart-area text-xl"></i>
+                        </div>
+                        <i class="fab fa-github text-2xl text-emerald-900 group-hover:text-emerald-400 transition"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold uppercase tracking-tighter mb-3">Rape Case Analysis</h3>
+                    <p class="text-emerald-100/50 text-sm leading-relaxed mb-8">
+                        Streamlit-based analytical dashboard for crime statistics. Built specialized tools for data cleaning and visual trend discovery in critical datasets.
+                    </p>
+                    <div class="flex gap-3 text-[10px] mono font-bold text-emerald-500">
+                        <span>STREAMLIT</span> <span>PYTHON</span> <span>PANDAS</span>
+                    </div>
+                </a>
+
+                <!-- Project: CraveNest -->
+                <a href="https://github.com" target="_blank" class="glass-card p-8 rounded-[2rem] group" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-10">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-black">
+                            <i class="fas fa-utensils text-xl"></i>
+                        </div>
+                        <i class="fab fa-github text-2xl text-emerald-900 group-hover:text-emerald-400 transition"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold uppercase tracking-tighter mb-3">CraveNest System</h3>
+                    <p class="text-emerald-100/50 text-sm leading-relaxed mb-8">
+                        Comprehensive Food Ordering System. Designed a responsive web interface (HTML/CSS) connected to a Python backend logic.
+                    </p>
+                    <div class="flex gap-3 text-[10px] mono font-bold text-emerald-500">
+                        <span>PYTHON</span> <span>HTML/CSS</span> <span>BACKEND</span>
+                    </div>
+                </a>
+
+                <!-- Project: Disk Simulator -->
+                <a href="https://github.com" target="_blank" class="glass-card p-8 rounded-[2rem] group" data-aos="zoom-in">
+                    <div class="flex justify-between items-start mb-10">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-black">
+                            <i class="fas fa-microchip text-xl"></i>
+                        </div>
+                        <i class="fab fa-github text-2xl text-emerald-900 group-hover:text-emerald-400 transition"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold uppercase tracking-tighter mb-3">Disk Scheduling</h3>
+                    <p class="text-emerald-100/50 text-sm leading-relaxed mb-8">
+                        OS simulator in C++. Implements algorithms like FCFS, SCAN, and C-SCAN with multithreading for advanced process management.
+                    </p>
+                    <div class="flex gap-3 text-[10px] mono font-bold text-emerald-500">
+                        <span>C++</span> <span>MULTITHREADING</span> <span>OS</span>
+                    </div>
+                </a>
+
+                <!-- Project: Dog Adoption -->
+                <a href="https://github.com" target="_blank" class="glass-card p-8 rounded-[2rem] group" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="flex justify-between items-start mb-10">
+                        <div class="w-12 h-12 bg-emerald-500 rounded-2xl flex items-center justify-center text-black">
+                            <i class="fas fa-dog text-xl"></i>
+                        </div>
+                        <i class="fab fa-github text-2xl text-emerald-900 group-hover:text-emerald-400 transition"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold uppercase tracking-tighter mb-3">Adoption Management</h3>
+                    <p class="text-emerald-100/50 text-sm leading-relaxed mb-8">
+                        GUI application for shelter management. Utilizes Python Tkinter and Oracle Database for secure data persistence and retrieval.
+                    </p>
+                    <div class="flex gap-3 text-[10px] mono font-bold text-emerald-500">
+                        <span>TKINTER</span> <span>ORACLE DB</span> <span>PYTHON</span>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Contact -->
+    <footer id="contact" class="py-32 px-6 text-center">
+        <div data-aos="fade-up">
+            <h2 class="text-5xl md:text-7xl font-black mb-12 tracking-tighter text-white">GET IN TOUCH.</h2>
+            <div class="flex flex-col items-center space-y-6">
+                <a href="mailto:sanchanasivakumar.in@gmail.com" class="text-xl md:text-3xl font-mono text-emerald-400 hover:text-white transition tracking-tight">sanchanasivakumar.in@gmail.com</a>
+                <p class="text-emerald-100/30 font-mono text-sm tracking-widest uppercase italic">+91 9500434133</p>
+            </div>
+            <div class="flex justify-center space-x-10 mt-16">
+                <a href="https://linkedin.com" target="_blank" class="text-emerald-800 hover:text-emerald-400 text-3xl transition"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com" target="_blank" class="text-emerald-800 hover:text-emerald-400 text-3xl transition"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="mt-24 text-[10px] font-mono tracking-[0.8em] text-emerald-900 uppercase">SANCHANA S &copy; 2024</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: false,
+            mirror: true,
+            offset: 50
+        });
+    </script>
+</body>
+</html>
